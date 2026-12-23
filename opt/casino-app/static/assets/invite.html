@@ -1,0 +1,13 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ocean Casino · Приглашение</title>
+<style>body{margin:0;display:grid;place-items:center;min-height:100dvh;background:#080d19;color:#eef3ff;font:16px/1.5 system-ui}main{max-width:380px;margin:18px;padding:24px;border:1px solid #ffffff22;border-radius:22px;background:linear-gradient(140deg,#1d376b,#12172b)}a,code{display:block;color:white;text-align:center;padding:14px;background:#316be3;border-radius:14px;text-decoration:none}code{background:#090f20;user-select:all;overflow-wrap:anywhere}small{color:#adc9ff;letter-spacing:2px}</style>
+<main><small>OCEAN CASINO</small><h1>Приглашение друга</h1><p id="info">Ссылка недействительна</p><div hidden id="steps"><a id="open">Открыть @ludebot</a><p>Если ссылка не открылась, отправьте эту команду в первом сообщении боту @ludebot в OceanGram.</p><code id="cmd"></code></div></main>
+<script>
+const code=location.hash.slice(1)
+if(/^[A-Za-z0-9_-]{16}$/.test(code)){
+ document.querySelector('#info').textContent='При первом входе откройте бота в OceanGram и нажмите «Старт». Друг получит бонус за ваши пополнения.'
+ document.querySelector('#open').href='tg://resolve?domain=ludebot&start=ref_'+code
+ document.querySelector('#cmd').textContent='/start ref_'+code
+ document.querySelector('#steps').hidden=false
+}
+</script></html>

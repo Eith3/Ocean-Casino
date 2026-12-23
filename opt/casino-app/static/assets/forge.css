@@ -1,0 +1,27 @@
+.game-tile.f-cover,.f-stage{--rim:#ff9151;--glow:#ff65184d;background:radial-gradient(ellipse at 63% 55%,#c34425 0,#72223855 39%,transparent 75%),repeating-conic-gradient(from 25deg at 63% 55%,#ff7b160e 0 2deg,transparent 3deg 14deg),linear-gradient(133deg,#151635,#3e172f 60%,#170e2a)}
+.f-art{position:absolute;height:106%;width:73%;top:-4%;right:0;filter:drop-shadow(0 5px 8px #2c0d26)}
+.f-tabs,.f-prizes{display:flex;gap:7px}
+.f-tabs button,.f-grid button,.f-prizes>div{color:#fff;border:1px solid #ffffff24;background:#141d36;border-radius:14px;min-width:0;font:inherit;cursor:pointer}
+.f-tabs button{flex:1;padding:11px 2px;font-size:13px;font-weight:700}
+.f-tabs [aria-pressed=true]{color:#ffda92;background:#482937;border-color:#ff935a}
+#forgeBody p,#forgeBody details,.slot-terms{font-size:13px;line-height:1.55;color:#bbc4e1;margin:12px 0}
+#forgeBody summary,.slot-terms summary{color:#ffd185;cursor:pointer}
+.f-stage{padding:16px 12px;border:1px solid #ffbd7066;box-shadow:inset 0 0 32px #17062099;border-radius:22px;text-align:center;overflow:hidden}
+.f-stage strong{color:#ffdb91;letter-spacing:1.5px;font-size:13px;text-transform:uppercase}
+.f-stage>img{display:block;width:135px;margin:12px auto;filter:drop-shadow(0 0 20px #ff9a48aa);animation:forge-pop .4s ease-out}
+.f-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:12px 0}
+.f-grid button,.f-prizes>div{display:grid;align-content:center;justify-items:center;padding:6px 3px;gap:3px;font-size:11px;overflow-wrap:anywhere}
+.f-grid button:disabled{opacity:.5}
+.f-grid img{width:85%;max-width:76px;aspect-ratio:1;object-fit:contain}
+.f-stage button{aspect-ratio:1;background:#170f24a8;border:1px solid #ffac60;box-shadow:inset 0 0 14px #ff882f44;font-size:26px}
+.f-grid span,.f-prizes span{color:#ffc870}
+.f-price{font-size:13px;margin:16px 0 12px}
+.f-prizes>div{flex:1;background:#110d25a6;cursor:default;font-size:13px}
+.f-prizes>div+div{border-color:#ffcf77;background:linear-gradient(160deg,#c664214d,#22122a)}
+.f-prizes img{width:72px;height:72px;object-fit:contain}
+#forgeBody .sec-label,#forgeBody .btn-ghost,#forgeBody .btn-main{margin-top:14px}
+#forgeBody .btn-main{background:linear-gradient(115deg,#ffd67c,#ff8954);color:#271424;box-shadow:0 6px 22px #fe622630}
+.f-hit .f-grid{animation:forge-strike .72s ease-in both}
+@keyframes forge-strike{65%{transform:translateY(50px) scale(.25);filter:brightness(6)}100%{transform:scale(1.3);opacity:0}}
+@keyframes forge-pop{from{transform:scale(.3) rotate(-22deg);filter:brightness(4)}}
+@media(prefers-reduced-motion:reduce){.f-hit .f-grid,.f-stage>img{animation:none}}

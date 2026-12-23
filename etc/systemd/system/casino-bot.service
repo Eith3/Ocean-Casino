@@ -1,0 +1,12 @@
+[Unit]
+Description=OceanGram NFT Casino Bot
+After=network.target
+
+[Service]
+ExecStart=/opt/venv/bin/python /opt/casino-bot/casino_bot.py
+Restart=always
+RestartSec=5
+WorkingDirectory=/opt/casino-bot
+
+[Install]
+WantedBy=multi-user.target

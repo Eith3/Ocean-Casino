@@ -1,0 +1,24 @@
+.b-entry,.b-row,.b-controls{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.b-entry{color:#fff;font:700 16px var(--body);width:100%;margin:12px 0;padding:16px;background:linear-gradient(110deg,#263d7f,#272143);cursor:pointer}
+.b-entry small{font-size:12px;color:#bfdaff;font-weight:500}
+.b-box{padding:16px;margin:12px 0;overflow-wrap:anywhere}
+.b-level{background:radial-gradient(circle at 97% 0,#5181f255,transparent 58%),linear-gradient(115deg,#182851,#211b3f)}
+.b-level strong,.b-amount{display:block;font:bold 22px var(--body);margin:7px 0}
+.b-level progress{width:100%;height:12px;accent-color:#72a7ff;margin:8px 0}
+.b-box small,.b-muted{display:block;color:#b1bfdb;font-size:13px;line-height:1.55}
+.b-box summary{cursor:pointer;color:#b6d2ff;margin-top:12px;font-size:14px}
+.b-box .btn-main{width:auto;padding:12px 15px;font-size:14px;min-width:102px}
+.b-box .btn-main:disabled{background:#ffffff10;color:#a6b3cd;box-shadow:none}
+.b-box input,.b-box select{width:100%;min-width:0;background:#0a1020;border:1px solid #ffffff25;border-radius:10px;padding:10px 6px;color:#edf4ff;font-size:14px;color-scheme:dark}
+.b-controls{margin:10px 0}
+.b-controls>*{min-width:0}
+.b-controls span{font-size:12px;flex:0 0 29%}
+.b-event{border-top:1px solid #ffffff15;padding:11px 0;font-size:14px}
+.b-event b{font-variant-numeric:tabular-nums}
+.b-row>div{min-width:0}
+.b-box .b-all{width:100%;margin-top:10px}
+.b-gem{display:inline-block;width:19px;height:21px;vertical-align:-2px;clip-path:polygon(50% 0,100% 30%,86% 76%,50% 100%,14% 76%,0 30%);background:conic-gradient(from 25deg,var(--metal),#fff,var(--metal),#513d6380,var(--metal),white,var(--metal));margin-right:3px}
+.b-level progress{appearance:none;border:0;border-radius:10px;background:#ffffff20;height:7px;overflow:hidden}
+.b-level progress::-webkit-progress-bar{background:transparent}
+.b-level progress::-webkit-progress-value{background:linear-gradient(90deg,#548aff,#9beafd);border-radius:8px}
+.b-level progress::-moz-progress-bar{background:#72a7ff}
